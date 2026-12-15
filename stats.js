@@ -16,4 +16,6 @@ fs.stat("notes.txt", (err, stats)=>{
         console.log(stats.size);
         
     })
+
+    
 })
